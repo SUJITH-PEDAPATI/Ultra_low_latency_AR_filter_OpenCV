@@ -1,0 +1,21 @@
+[project]
+name = "ultra-low-latency-ar-filter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "SUJITH PEDAPATI", email = "pedapatisujith@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "mediapipe>=1.0.1",
+    "numpy>=2.5.2",
+    "opencv-python>=5.0.0.93",
+]
+
+[project.scripts]
+ultra-low-latency-ar-filter = "ultra_low_latency_ar_filter:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
